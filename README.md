@@ -69,7 +69,11 @@
         <p>Learn the Repeating Properties of Elements.</p>
         <a href="https://drive.google.com/file/d/1d617OzDpSiCSueibGq0kyDKmkFFNdo9N/view?usp=drivesdk">Download</a>
     </div>
-
+   
+<div class="book">
+        <h2>Chemistry Laboratory Manual-I </h2>
+        <p>Titrations of Acids and Bases.</p>
+        <a href="https://drive.google.com/file/d/13_zMMFR3igWByYkPOeZoiHWougHINLr5/view?usp=drivesdk">Download</a>
 </div>
 
 </body>
